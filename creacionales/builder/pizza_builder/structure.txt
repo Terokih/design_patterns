@@ -1,0 +1,4 @@
+├── pizza.py          # Definición del objeto base (Producto)
+├── pizza_builder.py  # Builder abstracto y concrete builders (recetas)
+├── cook.py           # Clase directora (Director)
+└── main.py           # Código cliente / punto de entrada
