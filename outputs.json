@@ -1,0 +1,215 @@
+[
+  {
+    "pattern_dir": "comportamiento/chain_of_responsability",
+    "script": "comportamiento/chain_of_responsability/main.py",
+    "returncode": 0,
+    "duration_ms": 123.36,
+    "stdout": "Level One Support has resolved the issue\nLevel Two Support has resolved the issue\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/handler.cpython-314.pyc",
+      "__pycache__/request.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "comportamiento/command",
+    "script": "comportamiento/command/main.py",
+    "returncode": 0,
+    "duration_ms": 122.61,
+    "stdout": "Text copied\nText pasted\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 3,
+    "pyc_files": [
+      "__pycache__/command.cpython-314.pyc",
+      "__pycache__/invoker.cpython-314.pyc",
+      "__pycache__/receiver.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "comportamiento/observer",
+    "script": "comportamiento/observer/main.py",
+    "returncode": 0,
+    "duration_ms": 87.88,
+    "stdout": "Current temperature: 20 °C\nCurrent temperature: 30 °C\nCurrent temperature: 40 °C\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/observer.cpython-314.pyc",
+      "__pycache__/subject.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "comportamiento/state",
+    "script": "comportamiento/state/main.py",
+    "returncode": 0,
+    "duration_ms": 149.4,
+    "stdout": "Starting playback...\nPausing...\nPlaying...\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/context.cpython-314.pyc",
+      "__pycache__/state.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "comportamiento/strategy",
+    "script": "comportamiento/strategy/main.py",
+    "returncode": 0,
+    "duration_ms": 251.29,
+    "stdout": "Comisión fija: 5\nComisión por porcentaje: 5.0\n",
+    "stderr": "",
+    "has_pyc": false,
+    "pyc_count": 0,
+    "pyc_files": []
+  },
+  {
+    "pattern_dir": "creacionales/abstract_factory",
+    "script": "creacionales/abstract_factory/main.py",
+    "returncode": 0,
+    "duration_ms": 174.48,
+    "stdout": "--- Probando Interfaz Oscura ---\nBotón oscuro\nTextbox oscuro\n\n--- Probando Interfaz Clara ---\nBotón claro\nTextbox claro\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/abstract_factory.cpython-314.pyc",
+      "__pycache__/concrete_factory.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "creacionales/builder/pizza_builder",
+    "script": "creacionales/builder/pizza_builder/main.py",
+    "returncode": 0,
+    "duration_ms": 61.79,
+    "stdout": "Masa: regular, Salsa: tomate, Topping: queso mozzarella\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 3,
+    "pyc_files": [
+      "__pycache__/cook.cpython-314.pyc",
+      "__pycache__/pizza.cpython-314.pyc",
+      "__pycache__/pizza_builder.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "creacionales/factory_method",
+    "script": "creacionales/factory_method/main.py",
+    "returncode": 0,
+    "duration_ms": 83.88,
+    "stdout": "Auto Sedan entregado\nCamión Remolque entregado\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 4,
+    "pyc_files": [
+      "vehicle_factory/__pycache__/client_code.cpython-314.pyc",
+      "vehicle_factory/__pycache__/concrete_factory.cpython-314.pyc",
+      "vehicle_factory/__pycache__/creator.cpython-314.pyc",
+      "vehicle_factory/__pycache__/product.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "creacionales/prototype",
+    "script": "creacionales/prototype/main.py",
+    "returncode": 0,
+    "duration_ms": 231.47,
+    "stdout": "Original Config: {'OS': 'Linux', 'Version': 'Ubuntu 18.04'}\nCloned Config: {'OS': 'Linux', 'Version': 'Ubuntu 18.04'}\nFalse\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/concrete_prototype.cpython-314.pyc",
+      "__pycache__/prototype.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "creacionales/singleton",
+    "script": "creacionales/singleton/main.py",
+    "returncode": 0,
+    "duration_ms": 826.85,
+    "stdout": "True\nTrue\n",
+    "stderr": "",
+    "has_pyc": false,
+    "pyc_count": 0,
+    "pyc_files": []
+  },
+  {
+    "pattern_dir": "estructural/adapter",
+    "script": "estructural/adapter/main.py",
+    "returncode": 0,
+    "duration_ms": 177.57,
+    "stdout": "--- Carga directa desde JSON ---\n[{'name': 'Alice', 'age': 30}, {'name': 'Bob', 'age': 25}]\n\n--- Carga desde CSV usando Adapter a JSON ---\n[{'name': 'Alice', 'age': '30'}, {'name': 'Bob', 'age': '25'}]\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/adapters.cpython-314.pyc",
+      "__pycache__/data_handlers.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "estructural/bridge",
+    "script": "estructural/bridge/main.py",
+    "returncode": 0,
+    "duration_ms": 127.61,
+    "stdout": "Drawing Circle as lines\nDrawing Circle as pixels\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/abstraction.cpython-314.pyc",
+      "__pycache__/implementor.cpython-314.pyc"
+    ]
+  },
+  {
+    "pattern_dir": "estructural/composite",
+    "script": "estructural/composite/main.py",
+    "returncode": 0,
+    "duration_ms": 143.72,
+    "stdout": "Directory: directory1\nFile: file1.txt\nFile: file2.txt\n",
+    "stderr": "",
+    "has_pyc": false,
+    "pyc_count": 0,
+    "pyc_files": []
+  },
+  {
+    "pattern_dir": "estructural/decorator",
+    "script": "estructural/decorator/main.py",
+    "returncode": 0,
+    "duration_ms": 196.22,
+    "stdout": "Texto original (sin decorar):\nHola mundo\n\nTexto decorado:\n<html>Hola mundo</html>\n",
+    "stderr": "",
+    "has_pyc": false,
+    "pyc_count": 0,
+    "pyc_files": []
+  },
+  {
+    "pattern_dir": "estructural/facade",
+    "script": "estructural/facade/main.py",
+    "returncode": 0,
+    "duration_ms": 132.33,
+    "stdout": "Verificando inventario para el producto: 456\nProcesando pago de $100 para el usuario: 123\nVerificando envío del producto 456 para el usuario 123\nResultado de la orden: True\n",
+    "stderr": "",
+    "has_pyc": false,
+    "pyc_count": 0,
+    "pyc_files": []
+  },
+  {
+    "pattern_dir": "estructural/flyweight",
+    "script": "estructural/flyweight/main.py",
+    "returncode": 0,
+    "duration_ms": 200.33,
+    "stdout": "¿piece1 es idéntica a piece2?: True\nDisplaying Rook Black at position A8\nDisplaying Rook Black at position H8\n",
+    "stderr": "",
+    "has_pyc": true,
+    "pyc_count": 2,
+    "pyc_files": [
+      "__pycache__/factory.cpython-314.pyc",
+      "__pycache__/flyweight.cpython-314.pyc"
+    ]
+  }
+]
